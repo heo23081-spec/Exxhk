@@ -1,1 +1,1 @@
-require(74908609098900).nekouwu("Name")
+loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/NekoHub/refs/heads/main/Nekohub.lua"))()
