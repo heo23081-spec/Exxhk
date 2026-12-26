@@ -1,0 +1,1503 @@
+--[=[
+ d888b  db    db d888888b      .d888b.      db      db    db  .d8b.  
+88' Y8b 88    88   `88'        VP  `8D      88      88    88 d8' `8b 
+88      88    88    88            odD'      88      88    88 88ooo88 
+88  ooo 88    88    88          .88'        88      88    88 88~~~88 
+88. ~8~ 88b  d88   .88.        j88.         88booo. 88b  d88 88   88    @uniquadev
+ Y888P  ~Y8888P' Y888888P      888888D      Y88888P ~Y8888P' YP   YP  CONVERTER 
+]=]
+
+-- Instances: 12 | Scripts: 4 | Modules: 0 | Tags: 0
+local G2L = {};
+
+-- StarterGui.ScreenGui
+G2L["1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
+G2L["1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
+
+
+-- StarterGui.ScreenGui.Adminicon
+G2L["2"] = Instance.new("ImageLabel", G2L["1"]);
+G2L["2"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["2"]["BackgroundTransparency"] = 1;
+G2L["2"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["2"]["BorderSizePixel"] = 0;
+G2L["2"]["Image"] = [[rbxassetid://5025639356]];
+G2L["2"]["Name"] = [[Adminicon]];
+G2L["2"]["Position"] = UDim2.new(0.91637, 0, 0.86047, 0);
+G2L["2"]["Size"] = UDim2.new(0, 82, 0, 80);
+
+
+-- StarterGui.ScreenGui.Adminicon.LocalScript
+G2L["3"] = Instance.new("LocalScript", G2L["2"]);
+
+
+
+-- StarterGui.ScreenGui.Adminicon.RankPanel
+G2L["4"] = Instance.new("Frame", G2L["2"]);
+G2L["4"]["BackgroundColor3"] = Color3.fromRGB(53, 53, 53);
+G2L["4"]["BackgroundTransparency"] = 0.3;
+G2L["4"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4"]["BorderSizePixel"] = 0;
+G2L["4"]["Name"] = [[RankPanel]];
+G2L["4"]["Position"] = UDim2.new(-3.77115, 0, 0.12812, 0);
+G2L["4"]["Size"] = UDim2.new(0, 301, 0, 69);
+
+
+-- StarterGui.ScreenGui.Adminicon.RankPanel.inner
+G2L["5"] = Instance.new("Frame", G2L["4"]);
+G2L["5"]["BackgroundColor3"] = Color3.fromRGB(34, 34, 34);
+G2L["5"]["BackgroundTransparency"] = 0.3;
+G2L["5"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["5"]["BorderSizePixel"] = 0;
+G2L["5"]["Name"] = [[inner]];
+G2L["5"]["Position"] = UDim2.new(0.01981, 0, 0.11594, 0);
+G2L["5"]["Size"] = UDim2.new(0, 288, 0, 52);
+
+
+-- StarterGui.ScreenGui.Adminicon.RankPanel.inner.TextLabel
+G2L["6"] = Instance.new("TextLabel", G2L["5"]);
+G2L["6"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["6"]["BackgroundTransparency"] = 1;
+G2L["6"]["BorderColor3"] = Color3.fromRGB(243, 247, 8);
+G2L["6"]["BorderSizePixel"] = 0;
+G2L["6"]["FontFace"] = Font.new([[rbxasset://fonts/families/Merriweather.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["6"]["Position"] = UDim2.new(-0.06597, 0, 0.09615, 0);
+G2L["6"]["Size"] = UDim2.new(0, 142, 0, 41);
+G2L["6"]["Text"] = [[Fe MrBean Admin ]];
+G2L["6"]["TextColor3"] = Color3.fromRGB(240, 0, 0);
+G2L["6"]["TextScaled"] = true;
+G2L["6"]["TextSize"] = 16;
+G2L["6"]["TextWrapped"] = true;
+
+
+-- StarterGui.ScreenGui.Adminicon.RankPanel.inner.TextLabel.LocalScript
+G2L["7"] = Instance.new("LocalScript", G2L["6"]);
+
+
+
+-- StarterGui.ScreenGui.Adminicon.RankPanel.inner.TextLabel
+G2L["8"] = Instance.new("TextLabel", G2L["5"]);
+G2L["8"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["8"]["BackgroundTransparency"] = 1;
+G2L["8"]["BorderColor3"] = Color3.fromRGB(243, 247, 8);
+G2L["8"]["BorderSizePixel"] = 0;
+G2L["8"]["FontFace"] = Font.new([[rbxasset://fonts/families/Merriweather.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["8"]["Position"] = UDim2.new(0.63194, 0, 0.05769, 0);
+G2L["8"]["Size"] = UDim2.new(0, 128, 0, 44);
+G2L["8"]["Text"] = [[Made By Garry]];
+G2L["8"]["TextColor3"] = Color3.fromRGB(13, 198, 240);
+G2L["8"]["TextScaled"] = true;
+G2L["8"]["TextSize"] = 16;
+G2L["8"]["TextWrapped"] = true;
+
+
+-- StarterGui.ScreenGui.Adminicon.RankPanel.inner.TextLabel.LocalScript
+G2L["9"] = Instance.new("LocalScript", G2L["8"]);
+
+
+
+-- StarterGui.ScreenGui.Commandbar
+G2L["a"] = Instance.new("Frame", G2L["1"]);
+G2L["a"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["a"]["BackgroundTransparency"] = 0.5;
+G2L["a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["a"]["BorderSizePixel"] = 0;
+G2L["a"]["Name"] = [[Commandbar]];
+G2L["a"]["Position"] = UDim2.new(0, 0, 0.0104, 0);
+G2L["a"]["Size"] = UDim2.new(1, 0, 0.01733, 32);
+
+
+-- StarterGui.ScreenGui.Commandbar.LocalScript
+G2L["b"] = Instance.new("LocalScript", G2L["a"]);
+
+
+
+-- StarterGui.ScreenGui.Commandbar.TextBox
+G2L["c"] = Instance.new("TextBox", G2L["a"]);
+G2L["c"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["c"]["BackgroundTransparency"] = 1;
+G2L["c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["c"]["BorderSizePixel"] = 0;
+G2L["c"]["FontFace"] = Font.new([[rbxasset://fonts/families/Merriweather.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["c"]["PlaceholderColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["c"]["PlaceholderText"] = [[Enter Command..]];
+G2L["c"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["c"]["Text"] = [[]];
+G2L["c"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["c"]["TextSize"] = 14;
+
+
+-- StarterGui.ScreenGui.Adminicon.LocalScript
+local function C_3()
+local script = G2L["3"];
+	local icon = script.Parent
+	local TweenService = game:GetService("TweenService")
+	
+	local panel = icon:WaitForChild("RankPanel")
+	local inner = panel:WaitForChild("inner")
+	
+	local NORMAL_IMAGE = "rbxassetid://5025639356"
+	local HOVER_IMAGE  = "rbxassetid://103253066572613"
+	
+	icon.Active = true
+	icon.ZIndex = 20
+	panel.ZIndex = 25
+	
+	local SHOWN_POS  = panel.Position
+	local HIDDEN_POS = SHOWN_POS + UDim2.fromOffset(-260, 0)
+	
+	local tweenInfo = TweenInfo.new(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+	
+	-- Initial state
+	icon.Image = NORMAL_IMAGE
+	icon.Rotation = 0
+	panel.Visible = true
+	panel.Position = HIDDEN_POS
+	panel.BackgroundTransparency = 1
+	inner.BackgroundTransparency = 1
+	for _, child in panel:GetDescendants() do
+		if child:IsA("TextLabel") then
+			child.TextTransparency = 1
+		end
+	end
+	
+	local function showHover()
+		icon.Image = HOVER_IMAGE
+		TweenService:Create(panel, tweenInfo, {
+			Position = SHOWN_POS,
+			BackgroundTransparency = 0.2,
+		}):Play()
+		TweenService:Create(inner, tweenInfo, { BackgroundTransparency = 0.2 }):Play()
+		for _, child in panel:GetDescendants() do
+			if child:IsA("TextLabel") then
+				TweenService:Create(child, tweenInfo, { TextTransparency = 0 }):Play()
+			end
+		end
+	end
+	
+	local function hideHover()
+		icon.Image = NORMAL_IMAGE
+		TweenService:Create(panel, tweenInfo, {
+			Position = HIDDEN_POS,
+			BackgroundTransparency = 1,
+		}):Play()
+		TweenService:Create(inner, tweenInfo, { BackgroundTransparency = 1 }):Play()
+		for _, child in panel:GetDescendants() do
+			if child:IsA("TextLabel") then
+				TweenService:Create(child, tweenInfo, { TextTransparency = 1 }):Play()
+			end
+		end
+	end
+	
+	icon.MouseEnter:Connect(showHover)
+	icon.MouseLeave:Connect(hideHover)
+end;
+task.spawn(C_3);
+-- StarterGui.ScreenGui.Adminicon.RankPanel.inner.TextLabel.LocalScript
+local function C_7()
+local script = G2L["7"];
+	local textLabel = script.Parent
+	local RunService = game:GetService("RunService")
+	
+	local SPEED = 0.25 
+	local SATURATION = 1
+	local VALUE = 1 
+	
+	local hue = 0
+	
+	RunService.RenderStepped:Connect(function(dt)
+		hue = (hue + dt * SPEED) % 1
+		textLabel.TextColor3 = Color3.fromHSV(hue, SATURATION, VALUE)
+	end)
+	
+	
+end;
+task.spawn(C_7);
+-- StarterGui.ScreenGui.Adminicon.RankPanel.inner.TextLabel.LocalScript
+local function C_9()
+local script = G2L["9"];
+	local textLabel = script.Parent
+	local RunService = game:GetService("RunService")
+	
+	local SPEED = 0.25 -- full rainbow cycle every 4 seconds (increase = faster)
+	local SATURATION = 1
+	local VALUE = 1 -- 1 = bright, lower = darker
+	
+	local hue = 0
+	
+	RunService.RenderStepped:Connect(function(dt)
+		hue = (hue + dt * SPEED) % 1
+		textLabel.TextColor3 = Color3.fromHSV(hue, SATURATION, VALUE)
+	end)
+	
+	
+end;
+task.spawn(C_9);
+-- StarterGui.ScreenGui.Commandbar.LocalScript
+local function C_b()
+local script = G2L["b"];
+	local UserInputService = game:GetService("UserInputService")
+	local Players = game:GetService("Players")
+	local RunService = game:GetService("RunService")
+	local Lighting = game:GetService("Lighting")
+	local Stats = game:GetService("Stats")
+	
+	local LP = Players.LocalPlayer
+	local PREFIX = ";"
+	
+	local bar = script.Parent
+	local box = bar:WaitForChild("TextBox")
+	local gui = bar.Parent
+	
+	if gui:IsA("ScreenGui") then
+		gui.IgnoreGuiInset = true
+		gui.ResetOnSpawn = false
+	end
+	
+	bar.AnchorPoint = Vector2.new(0, 0)
+	bar.Size = UDim2.new(1, 0, 0, 44)
+	bar.Position = UDim2.new(0, 0, 0, 0)
+	bar.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+	bar.BackgroundTransparency = 0.5
+	bar.BorderSizePixel = 0
+	bar.Active = true
+	
+	box.AnchorPoint = Vector2.new(0, 0)
+	box.Size = UDim2.new(1, 0, 1, 0)
+	box.Position = UDim2.new(0, 0, 0, 0)
+	box.BackgroundTransparency = 1
+	box.BorderSizePixel = 0
+	box.Text = ""
+	box.TextEditable = true
+	box.ClearTextOnFocus = false
+	box.TextColor3 = Color3.new(1, 1, 1)
+	box.PlaceholderText = "Enter Command.."
+	box.PlaceholderColor3 = Color3.fromRGB(235, 235, 235)
+	box.TextXAlignment = Enum.TextXAlignment.Center
+	box.Font = Enum.Font.Merriweather
+	box.TextSize = 14
+	
+	bar.Visible = false
+	
+	local function say(title, text)
+		print(("[%s] %s"):format(title, text))
+	end
+	
+	local function getChar(plr)
+		plr = plr or LP
+		local char = plr.Character
+		if not char then return nil, nil, nil end
+		return char, char:FindFirstChildOfClass("Humanoid"), char:FindFirstChild("HumanoidRootPart")
+	end
+	
+	local function getPlayer(arg)
+		if not arg then return nil end
+		local lower = arg:lower()
+		if lower == "me" or lower == "self" then return LP end
+		for _, p in ipairs(Players:GetPlayers()) do
+			if p.Name:lower():sub(1, #lower) == lower
+				or p.DisplayName:lower():sub(1, #lower) == lower then
+				return p
+			end
+		end
+		return nil
+	end
+	
+	local function getPlayers(arg)
+		if not arg then return {} end
+		local lower = arg:lower()
+		if lower == "all" or lower == "everyone" then
+			return Players:GetPlayers()
+		elseif lower == "others" then
+			local out = {}
+			for _, p in ipairs(Players:GetPlayers()) do
+				if p ~= LP then table.insert(out, p) end
+			end
+			return out
+		end
+		local out = {}
+		for part in arg:gmatch("[^,]+") do
+			local p = getPlayer(part)
+			if p then table.insert(out, p) end
+		end
+		return out
+	end
+	
+	local function splitArgs(str)
+		local out = {}
+		for part in str:gmatch("%S+") do
+			table.insert(out, part)
+		end
+		return out
+	end
+	
+	local commands = {}
+	
+	local function register(name, desc, fn)
+		commands[name:lower()] = { name = name, desc = desc, func = fn }
+	end
+	
+	function execCmd(str)
+		str = tostring(str or ""):gsub("^%s+", ""):gsub("%s+$", "")
+		if str == "" then return end
+		local args = splitArgs(str)
+		local name = table.remove(args, 1)
+		if not name then return end
+		local cmd = commands[name:lower()]
+		if not cmd then
+			say("Error", "Unknown command: " .. name)
+			return
+		end
+		local ok, err = pcall(cmd.func, args)
+		if not ok then say("Error", tostring(err)) end
+	end
+	
+	register("help", "Show all commands", function()
+		local list = {}
+		for _, cmd in pairs(commands) do
+			table.insert(list, PREFIX .. cmd.name)
+		end
+		table.sort(list)
+		say("Commands", table.concat(list, ", "))
+	end)
+	
+	register("cmds", "Alias of help", function()
+		execCmd("help")
+	end)
+	
+	register("tp", "Teleport to a player (or all): tp <player>", function(args)
+		local targets = getPlayers(args[1])
+		if #targets == 0 then return say("TP", "Player not found") end
+		local _, _, pr = getChar(LP)
+		if not pr then return say("TP", "No character") end
+		for _, target in ipairs(targets) do
+			local _, _, tr = getChar(target)
+			if tr then
+				pr.CFrame = tr.CFrame + Vector3.new(0, 3, 0)
+				say("TP", "Teleported to " .. target.Name)
+			end
+		end
+	end)
+	
+	register("tpto", "Bring a player to you: tpto <player>", function(args)
+		local targets = getPlayers(args[1])
+		if #targets == 0 then return say("TP", "Player not found") end
+		local _, _, pr = getChar(LP)
+		if not pr then return say("TP", "No character") end
+		for _, target in ipairs(targets) do
+			local _, _, tr = getChar(target)
+			if tr then
+				tr.CFrame = pr.CFrame
+				say("TP", "Brought " .. target.Name .. " to you")
+			end
+		end
+	end)
+	
+	register("speed", "Set walkspeed: speed <n> [player]", function(args)
+		local n = tonumber(args[1])
+		if not n then return say("Speed", "Invalid number") end
+		local targets = args[2] and getPlayers(args[2]) or { LP }
+		if #targets == 0 then targets = { LP } end
+		for _, p in ipairs(targets) do
+			local _, hum = getChar(p)
+			if hum then
+				hum.WalkSpeed = n
+				say("Speed", ("%s WalkSpeed = %s"):format(p.Name, n))
+			end
+		end
+	end)
+	
+	register("jump", "Set jump power: jump <n> [player]", function(args)
+		local n = tonumber(args[1])
+		if not n then return say("Jump", "Invalid number") end
+		local targets = args[2] and getPlayers(args[2]) or { LP }
+		if #targets == 0 then targets = { LP } end
+		for _, p in ipairs(targets) do
+			local _, hum = getChar(p)
+			if hum then
+				hum.JumpPower = n
+				say("Jump", ("%s JumpPower = %s"):format(p.Name, n))
+			end
+		end
+	end)
+	
+	register("reset", "Reset your character", function()
+		local _, _, root = getChar(LP)
+		if root then
+			root.Parent:BreakJoints()
+		end
+		say("Reset", "Resetting")
+	end)
+	
+	register("freeze", "Toggle freeze on self", (function()
+		local frozen = false
+		return function()
+			local _, hum, root = getChar(LP)
+			if not (hum and root) then return end
+			frozen = not frozen
+			if frozen then
+				root.Anchored = true
+				hum.PlatformStand = true
+				say("Freeze", "Frozen")
+			else
+				root.Anchored = false
+				hum.PlatformStand = false
+				say("Freeze", "Unfrozen")
+			end
+		end
+	end)())
+	
+	register("sit", "Toggle sitting", (function()
+		local sitting = false
+		return function()
+			local _, hum = getChar(LP)
+			if not hum then return end
+			sitting = not sitting
+			hum.Sit = sitting
+			say("Sit", sitting and "Sitting" or "Standing")
+		end
+	end)())
+	
+	register("dance", "Play the dance animation", function()
+		local char, hum = getChar(LP)
+		if not (char and hum) then return end
+		local anim = char:FindFirstChildOfClass("Animate")
+		local animator = hum:FindFirstChildOfClass("Animator")
+		local dance = anim and anim:FindFirstChild("dance")
+		if not (animator and dance and dance:IsA("Animation")) then
+			return say("Dance", "No dance animation found")
+		end
+		local track = animator:LoadAnimation(dance)
+		track:Play()
+		say("Dance", "Dancing")
+	end)
+	
+	register("r6", "Set your rig type to R6", function()
+		local _, hum = getChar(LP)
+		if not hum then return say("Rig", "No humanoid") end
+		hum.RigType = Enum.HumanoidRigType.R6
+		say("Rig", "Set to R6")
+	end)
+	
+	register("r15", "Set your rig type to R15", function()
+		local _, hum = getChar(LP)
+		if not hum then return say("Rig", "No humanoid") end
+		hum.RigType = Enum.HumanoidRigType.R15
+		say("Rig", "Set to R15")
+	end)
+	
+	local godConn
+	register("god", "Make yourself invincible", function()
+		local _, hum = getChar(LP)
+		if not hum then return end
+		hum.MaxHealth = math.huge
+		hum.Health = math.huge
+		if godConn then godConn:Disconnect() end
+		godConn = hum.HealthChanged:Connect(function()
+			if hum.Health < math.huge then hum.Health = math.huge end
+		end)
+		say("God", "Enabled")
+	end)
+	
+	register("ungod", "Restore normal health", function()
+		if godConn then godConn:Disconnect() godConn = nil end
+		local _, hum = getChar(LP)
+		if hum then
+			hum.MaxHealth = 100
+			hum.Health = 100
+			say("God", "Disabled")
+		end
+	end)
+	
+	register("heal", "Restore health to full", function()
+		local _, hum = getChar(LP)
+		if hum then
+			hum.Health = hum.MaxHealth
+			say("Heal", "Health = " .. hum.MaxHealth)
+		end
+	end)
+	
+	register("invisible", "Toggle invisibility", (function()
+		local on = false
+		local saved = {}
+		return function()
+			local char, hum = getChar(LP)
+			if not (char and hum) then return end
+			on = not on
+			if on then
+				saved = {}
+				for _, v in ipairs(char:GetDescendants()) do
+					if v:IsA("BasePart") then
+						saved[v] = v.Transparency
+						v.Transparency = 1
+					end
+				end
+			else
+				for part, tr in pairs(saved) do
+					if part and part.Parent then part.Transparency = tr end
+				end
+				saved = {}
+			end
+			say("Invisible", on and "Enabled" or "Disabled")
+		end
+	end)())
+	
+	register("fullbright", "Max brightness, no fog", (function()
+		local on = false
+		local saved = {}
+		return function()
+			on = not on
+			if on then
+				saved = {
+					Ambient = Lighting.Ambient,
+					OutdoorAmbient = Lighting.OutdoorAmbient,
+					FogEnd = Lighting.FogEnd,
+					Brightness = Lighting.Brightness,
+				}
+				Lighting.Ambient = Color3.new(1, 1, 1)
+				Lighting.OutdoorAmbient = Color3.new(1, 1, 1)
+				Lighting.FogEnd = 0
+				Lighting.Brightness = 2
+				say("Fullbright", "Enabled")
+			else
+				Lighting.Ambient = saved.Ambient or Color3.new(0.5, 0.5, 0.5)
+				Lighting.OutdoorAmbient = saved.OutdoorAmbient or Color3.new(0.5, 0.5, 0.5)
+				Lighting.FogEnd = saved.FogEnd or 1e5
+				Lighting.Brightness = saved.Brightness or 2
+				saved = {}
+				say("Fullbright", "Disabled")
+			end
+		end
+	end)())
+	
+	register("gravity", "Set gravity: gravity <n>", function(args)
+		local n = tonumber(args[1])
+		if not n then return say("Gravity", "Invalid number") end
+		workspace.Gravity = n
+		say("Gravity", "Gravity = " .. n)
+	end)
+	
+	register("fly", "Toggle fly — WASD, Space up, Ctrl down, Q boost", (function()
+		local flying = false
+		local bv
+		local bg
+		local conn
+		local wish = Vector3.zero
+		local accel = 120
+		local decel = 160
+		local maxSpeed = 80
+		local boost = 2
+	
+		local function cleanup()
+			if conn then conn:Disconnect() conn = nil end
+			if bv then bv:Destroy() bv = nil end
+			if bg then bg:Destroy() bg = nil end
+			local _, hum, root = getChar(LP)
+			if root then root.AssemblyLinearVelocity = Vector3.zero end
+			if hum then
+				hum.PlatformStand = false
+				if hum.WalkSpeed <= 0 then hum.WalkSpeed = 16 end
+			end
+			wish = Vector3.zero
+		end
+	
+		local function attach()
+			local _, hum, root = getChar(LP)
+			if not (hum and root) then return false end
+	
+			hum.PlatformStand = true
+	
+			bg = Instance.new("BodyGyro")
+			bg.Name = "AdminFlyGyro"
+			bg.P = 10000
+			bg.D = 500
+			bg.MaxTorque = Vector3.new(1e6, 1e6, 1e6)
+			bg.CFrame = root.CFrame
+			bg.Parent = root
+	
+			bv = Instance.new("BodyVelocity")
+			bv.Name = "AdminFlyVelocity"
+			bv.P = 1250
+			bv.MaxForce = Vector3.new(1e6, 1e6, 1e6)
+			bv.Velocity = Vector3.zero
+			bv.Parent = root
+	
+			conn = RunService.Heartbeat:Connect(function(dt)
+				if not root or not root.Parent then
+					cleanup()
+					flying = false
+					return
+				end
+	
+				local cam = workspace.CurrentCamera
+				if not cam then return end
+	
+				local look = cam.CFrame.LookVector
+				local right = cam.CFrame.RightVector
+				local up = Vector3.new(0, 1, 0)
+	
+				local dir = Vector3.zero
+				if UserInputService:IsKeyDown(Enum.KeyCode.W) then dir += look end
+				if UserInputService:IsKeyDown(Enum.KeyCode.S) then dir -= look end
+				if UserInputService:IsKeyDown(Enum.KeyCode.D) then dir += right end
+				if UserInputService:IsKeyDown(Enum.KeyCode.A) then dir -= right end
+				if UserInputService:IsKeyDown(Enum.KeyCode.Space) then dir += up end
+				if UserInputService:IsKeyDown(Enum.KeyCode.LeftControl) then dir -= up end
+				if UserInputService:IsKeyDown(Enum.KeyCode.RightControl) then dir -= up end
+	
+				local speed = maxSpeed
+				if UserInputService:IsKeyDown(Enum.KeyCode.Q) then speed *= boost end
+	
+				local target = Vector3.zero
+				if dir.Magnitude > 0 then
+					target = dir.Unit * speed
+				end
+	
+				local rate = target.Magnitude > wish.Magnitude and accel or decel
+				local k = 1 - math.exp(-rate * dt)
+				wish = wish:Lerp(target, k)
+	
+				bv.Velocity = wish
+	
+				if dir.Magnitude > 0 then
+					local face = Vector3.new(dir.X, 0, dir.Z)
+					if face.Magnitude > 0 then
+						bg.CFrame = CFrame.new(root.Position, root.Position + face.Unit * 10)
+					end
+				else
+					bg.CFrame = CFrame.new(root.Position, root.Position + look)
+				end
+			end)
+	
+			return true
+		end
+	
+		return function()
+			flying = not flying
+			if flying then
+				if not attach() then
+					flying = false
+					return say("Fly", "No character")
+				end
+				say("Fly", "Enabled — WASD, Space up, Ctrl down, Q boost")
+			else
+				cleanup()
+				say("Fly", "Disabled")
+			end
+		end
+	end)())
+	
+	register("noclip", "Toggle noclip", (function()
+		local on = false
+		local conn
+		return function()
+			on = not on
+			if on then
+				conn = RunService.Stepped:Connect(function()
+					local char = LP.Character
+					if char then
+						for _, v in ipairs(char:GetDescendants()) do
+							if v:IsA("BasePart") then v.CanCollide = false end
+						end
+					end
+				end)
+				say("Noclip", "Enabled")
+			else
+				if conn then conn:Disconnect() conn = nil end
+				local char = LP.Character
+				if char then
+					for _, v in ipairs(char:GetDescendants()) do
+						if v:IsA("BasePart") then v.CanCollide = true end
+					end
+				end
+				say("Noclip", "Disabled")
+			end
+		end
+	end)())
+	
+	register("anti-afk", "Toggle anti-afk", (function()
+		local on = false
+		local thread
+		return function()
+			on = not on
+			if on then
+				if thread then task.cancel(thread) end
+				thread = task.spawn(function()
+					while on do
+						task.wait(55)
+						local _, hum = getChar(LP)
+						if hum and hum.FloorMaterial ~= Enum.Material.Air then
+							hum.Jump = true
+						end
+					end
+				end)
+				say("Anti-AFK", "Enabled")
+			else
+				if thread then task.cancel(thread) thread = nil end
+				say("Anti-AFK", "Disabled")
+			end
+		end
+	end)())
+	
+	register("anti-fling", "Toggle anti-fling", (function()
+		local on = false
+		local conn
+		local threshold = 100
+		return function()
+			on = not on
+			if on then
+				conn = RunService.Stepped:Connect(function()
+					local _, _, root = getChar(LP)
+					if root then
+						root.AssemblyAngularVelocity = Vector3.zero
+						if root.AssemblyLinearVelocity.Magnitude > threshold then
+							root.AssemblyLinearVelocity = Vector3.zero
+						end
+					end
+				end)
+				say("Anti-Fling", "Enabled")
+			else
+				if conn then conn:Disconnect() conn = nil end
+				say("Anti-Fling", "Disabled")
+			end
+		end
+	end)())
+	
+	register("fling", "Fling yourself or a target: fling [player]", function(args)
+		local targets = args[1] and getPlayers(args[1]) or { LP }
+		for _, p in ipairs(targets) do
+			local _, _, root = getChar(p)
+			if root then
+				root.AssemblyLinearVelocity = Vector3.new(0, 500, 0)
+				root.AssemblyAngularVelocity = Vector3.new(500, 500, 500)
+				say("Fling", "Flinging " .. p.Name)
+			end
+		end
+	end)
+	
+	register("walkfling", "Toggle walkfling", (function()
+		local on = false
+		local conn
+		return function()
+			on = not on
+			if on then
+				conn = RunService.Stepped:Connect(function()
+					local _, _, root = getChar(LP)
+					if root then
+						root.AssemblyAngularVelocity = Vector3.new(0, 50000, 0)
+						root.AssemblyLinearVelocity = root.CFrame.LookVector * 150
+					end
+				end)
+				say("Walkfling", "Enabled")
+			else
+				if conn then conn:Disconnect() conn = nil end
+				local _, _, root = getChar(LP)
+				if root then
+					root.AssemblyAngularVelocity = Vector3.zero
+					root.AssemblyLinearVelocity = Vector3.zero
+				end
+				say("Walkfling", "Disabled")
+			end
+		end
+	end)())
+	
+	register("invisfling", "Toggle invisfling", (function()
+		local on = false
+		local conn
+		local saved = {}
+		return function()
+			on = not on
+			local char = LP.Character
+			if not char then on = false return end
+			if on then
+				saved = {}
+				for _, v in ipairs(char:GetDescendants()) do
+					if v:IsA("BasePart") then
+						saved[v] = v.Transparency
+						v.Transparency = 1
+					end
+				end
+				conn = RunService.Stepped:Connect(function()
+					local _, _, root = getChar(LP)
+					if root then
+						root.AssemblyAngularVelocity = Vector3.new(0, 50000, 0)
+						root.AssemblyLinearVelocity = root.CFrame.LookVector * 150
+					end
+				end)
+				say("Invisfling", "Enabled")
+			else
+				if conn then conn:Disconnect() conn = nil end
+				for part, tr in pairs(saved) do
+					if part and part.Parent then part.Transparency = tr end
+				end
+				saved = {}
+				say("Invisfling", "Disabled")
+			end
+		end
+	end)())
+	
+	register("spin", "Spin yourself or a target: spin [player]", function(args)
+		local targets = args[1] and getPlayers(args[1]) or { LP }
+		for _, p in ipairs(targets) do
+			local _, _, root = getChar(p)
+			if root then
+				root.AssemblyAngularVelocity = Vector3.new(0, 1000, 0)
+				say("Spin", "Spinning " .. p.Name)
+			end
+		end
+	end)
+	
+	register("breakvelocity", "Zero your root velocity", function()
+		local _, _, root = getChar(LP)
+		if root then
+			root.AssemblyLinearVelocity = Vector3.zero
+			root.AssemblyAngularVelocity = Vector3.zero
+			say("BreakVelocity", "Velocity zeroed")
+		end
+	end)
+	
+	register("spam", "Spam chat: spam <text>", (function()
+		local on = false
+		local thread
+		local msg = ""
+		return function(args)
+			if not on then
+				on = true
+				msg = table.concat(args, " ")
+				if msg == "" then msg = "spam" end
+				thread = task.spawn(function()
+					while on do
+						local ok = pcall(function()
+							ReplicatedStorage.DefaultChatSystemChatEvents.SayMessageRequest:FireServer(msg, "All")
+						end)
+						if not ok then
+							pcall(function()
+								game:GetService("TextChatService").TextChannels.RBXGeneral:SendAsync(msg)
+							end)
+						end
+						task.wait(0.1)
+					end
+				end)
+				say("Spam", "Started")
+			else
+				on = false
+				if thread then task.cancel(thread) thread = nil end
+				say("Spam", "Stopped")
+			end
+		end
+	end)())
+	
+	register("unspam", "Stop chat spam", function()
+		execCmd("spam")
+	end)
+	
+	register("pmspam", "Whisper spam: pmspam <player> <text>", (function()
+		local on = false
+		local thread
+		local targetName = ""
+		local msg = ""
+		return function(args)
+			if not on then
+				targetName = args[1] or ""
+				msg = table.concat(args, " ", 2)
+				if targetName == "" or msg == "" then return say("PMSpam", "Usage: pmspam <player> <text>") end
+				on = true
+				thread = task.spawn(function()
+					while on do
+						local cmd = ("/w %s %s"):format(targetName, msg)
+						pcall(function()
+							ReplicatedStorage.DefaultChatSystemChatEvents.SayMessageRequest:FireServer(cmd, "All")
+						end)
+						task.wait(0.1)
+					end
+				end)
+				say("PMSpam", "Started on " .. targetName)
+			else
+				on = false
+				if thread then task.cancel(thread) thread = nil end
+				say("PMSpam", "Stopped")
+			end
+		end
+	end)())
+	
+	register("unpmspam", "Stop whisper spam", function()
+		execCmd("pmspam")
+	end)
+	
+	register("annoy", "Loop teleport to a player: annoy <player>", (function()
+		local on = false
+		local conn
+		local targetName = ""
+		return function(args)
+			if not on then
+				targetName = args[1] or ""
+				local target = getPlayer(targetName)
+				if not target then return say("Annoy", "Player not found") end
+				on = true
+				conn = RunService.Heartbeat:Connect(function()
+					local _, _, pr = getChar(LP)
+					local _, _, tr = getChar(target)
+					if pr and tr then
+						pr.CFrame = tr.CFrame + Vector3.new(0, 3, 0)
+					end
+				end)
+				say("Annoy", "Annoying " .. target.Name)
+			else
+				on = false
+				if conn then conn:Disconnect() conn = nil end
+				say("Annoy", "Stopped")
+			end
+		end
+	end)())
+	
+	register("unannoy", "Stop annoy loop", function()
+		execCmd("annoy")
+	end)
+	
+	register("stareat", "Stare at a player: stareat <player>", (function()
+		local on = false
+		local conn
+		local targetName = ""
+		return function(args)
+			if not on then
+				targetName = args[1] or ""
+				local target = getPlayer(targetName)
+				if not target then return say("StareAt", "Player not found") end
+				on = true
+				conn = RunService.Heartbeat:Connect(function()
+					local _, _, pr = getChar(LP)
+					local _, _, tr = getChar(target)
+					if pr and tr then
+						local look = tr.Position
+						pr.CFrame = CFrame.new(pr.Position, Vector3.new(look.X, pr.Position.Y, look.Z))
+					end
+				end)
+				say("StareAt", "Staring at " .. target.Name)
+			else
+				on = false
+				if conn then conn:Disconnect() conn = nil end
+				say("StareAt", "Stopped")
+			end
+		end
+	end)())
+	
+	register("unstareat", "Stop staring", function()
+		execCmd("stareat")
+	end)
+	
+	register("headsize", "Set head size: headsize <player> <size>", function(args)
+		local target = getPlayer(args[1])
+		if not target then return say("HeadSize", "Player not found") end
+		local n = tonumber(args[2])
+		if not n then return say("HeadSize", "Invalid size") end
+		local char = target.Character
+		if not char then return end
+		local head = char:FindFirstChild("Head")
+		if head and head:IsA("BasePart") then
+			head.Size = Vector3.new(n, n, n)
+			local mesh = head:FindFirstChildOfClass("SpecialMesh")
+			if mesh then mesh.Scale = Vector3.new(1, 1, 1) end
+			say("HeadSize", ("%s head = %s"):format(target.Name, n))
+		end
+	end)
+	
+	register("hitbox", "Set hitbox size and transparency: hitbox <player> <size> [transparency]", function(args)
+		local target = getPlayer(args[1])
+		if not target then return say("Hitbox", "Player not found") end
+		local n = tonumber(args[2])
+		if not n then return say("Hitbox", "Invalid size") end
+		local trans = tonumber(args[3]) or 0.5
+		local char = target.Character
+		if not char then return end
+		local hrp = char:FindFirstChild("HumanoidRootPart")
+		if hrp then
+			hrp.Size = Vector3.new(n, n, n)
+			hrp.Transparency = trans
+			hrp.CanCollide = false
+			say("Hitbox", ("%s hitbox = %s"):format(target.Name, n))
+		end
+	end)
+	
+	local baits = {}
+	register("bait", "Place a bait part: bait <command>", function(args)
+		local cmd = table.concat(args, " ")
+		if cmd == "" then return say("Bait", "Usage: bait <command>") end
+		local _, _, root = getChar(LP)
+		if not root then return end
+		local part = Instance.new("Part")
+		part.Name = "IYBait"
+		part.Size = Vector3.new(4, 4, 4)
+		part.Position = root.Position + Vector3.new(0, 0, -6)
+		part.Anchored = true
+		part.CanCollide = false
+		part.Transparency = 0.5
+		part.Color = Color3.fromRGB(255, 0, 0)
+		part.Parent = workspace
+		table.insert(baits, part)
+		local touched = false
+		part.Touched:Connect(function(hit)
+			if touched then return end
+			local hum = hit.Parent and hit.Parent:FindFirstChildOfClass("Humanoid")
+			if hum then
+				touched = true
+				execCmd(cmd)
+				part:Destroy()
+			end
+		end)
+		say("Bait", "Placed: " .. cmd)
+	end)
+	
+	register("removebait", "Remove all bait parts", function()
+		for _, part in ipairs(baits) do
+			if part and part.Parent then part:Destroy() end
+		end
+		baits = {}
+		for _, d in ipairs(workspace:GetDescendants()) do
+			if d.Name == "IYBait" and d:IsA("Part") then d:Destroy() end
+		end
+		say("Bait", "Removed all baits")
+	end)
+	
+	register("nobait", "Alias of removebait", function()
+		execCmd("removebait")
+	end)
+	
+	register("autojump", "Toggle auto-jump", (function()
+		local on = false
+		local conn
+		return function()
+			on = not on
+			if on then
+				conn = RunService.Heartbeat:Connect(function()
+					local _, hum = getChar(LP)
+					if hum and hum.FloorMaterial ~= Enum.Material.Air then
+						hum.Jump = true
+					end
+				end)
+				say("AutoJump", "Enabled")
+			else
+				if conn then conn:Disconnect() conn = nil end
+				say("AutoJump", "Disabled")
+			end
+		end
+	end)())
+	
+	register("autoclick", "Toggle auto-click: autoclick [delay]", (function()
+		local on = false
+		local conn
+		local delay = 0.1
+		local nextClick = 0
+		return function(args)
+			on = not on
+			if on then
+				delay = tonumber(args[1]) or 0.1
+				nextClick = tick()
+				conn = RunService.Heartbeat:Connect(function()
+					if tick() >= nextClick then
+						nextClick = tick() + delay
+						local vim = game:GetService("VirtualInputManager")
+						vim:SendMouseButtonEvent(0, 0, 0, true, game, 0)
+						vim:SendMouseButtonEvent(0, 0, 0, false, game, 0)
+					end
+				end)
+				say("AutoClick", "Enabled every " .. delay .. "s")
+			else
+				if conn then conn:Disconnect() conn = nil end
+				say("AutoClick", "Disabled")
+			end
+		end
+	end)())
+	
+	register("nosit", "Force sit on self", (function()
+		local on = false
+		local conn
+		return function()
+			on = not on
+			if on then
+				conn = RunService.Heartbeat:Connect(function()
+					local _, hum = getChar(LP)
+					if hum then hum.Sit = true end
+				end)
+				say("NoSit", "Force sitting")
+			else
+				if conn then conn:Disconnect() conn = nil end
+				local _, hum = getChar(LP)
+				if hum then hum.Sit = false end
+				say("NoSit", "Released")
+			end
+		end
+	end)())
+	
+	register("unnosit", "Stop force sitting", function()
+		execCmd("nosit")
+	end)
+	
+	register("bhop", "Toggle bunny-hop", (function()
+		local on = false
+		local conn
+		return function()
+			on = not on
+			if on then
+				conn = RunService.Heartbeat:Connect(function()
+					local _, hum = getChar(LP)
+					if hum and hum.FloorMaterial ~= Enum.Material.Air then
+						hum.Jump = true
+					end
+				end)
+				say("BHop", "Enabled")
+			else
+				if conn then conn:Disconnect() conn = nil end
+				say("BHop", "Disabled")
+			end
+		end
+	end)())
+	
+	register("bunnyhop", "Alias of bhop", function()
+		execCmd("bhop")
+	end)
+	
+	register("hug", "Play hug on a target: hug <player>", function(args)
+		local target = getPlayer(args[1])
+		if not target then return say("Hug", "Player not found") end
+		local _, _, tr = getChar(target)
+		local _, _, pr = getChar(LP)
+		if tr and pr then
+			pr.CFrame = tr.CFrame + tr.CFrame.LookVector * 3
+			say("Hug", "Hugging " .. target.Name)
+		end
+	end)
+	
+	register("unhug", "Stop hugging", function()
+		local _, _, pr = getChar(LP)
+		if pr then
+			pr.CFrame = pr.CFrame + pr.CFrame.LookVector * -5
+			say("Unhug", "Released")
+		end
+	end)
+	
+	register("bang", "Toggle bang loop on a target: bang <player>", (function()
+		local on = false
+		local conn
+		local targetName = ""
+		return function(args)
+			if not on then
+				targetName = args[1] or ""
+				local target = getPlayer(targetName)
+				if not target then return say("Bang", "Player not found") end
+				on = true
+				conn = RunService.Heartbeat:Connect(function()
+					local _, _, pr = getChar(LP)
+					local _, _, tr = getChar(target)
+					if pr and tr then
+						pr.CFrame = tr.CFrame + tr.CFrame.LookVector * 2
+					end
+				end)
+				say("Bang", "Started on " .. target.Name)
+			else
+				on = false
+				if conn then conn:Disconnect() conn = nil end
+				say("Bang", "Stopped")
+			end
+		end
+	end)())
+	
+	register("unbang", "Stop bang loop", function()
+		execCmd("bang")
+	end)
+	
+	register("esp", "Toggle player outlines", (function()
+		local on = false
+		local conn
+		return function()
+			on = not on
+			if on then
+				for _, p in ipairs(Players:GetPlayers()) do
+					if p ~= LP and p.Character then
+						local h = Instance.new("Highlight")
+						h.Name = "AdminESP"
+						h.Adornee = p.Character
+						h.FillColor = Color3.fromRGB(255, 60, 60)
+						h.OutlineColor = Color3.fromRGB(255, 255, 255)
+						h.FillTransparency = 0.5
+						h.Parent = p.Character
+					end
+				end
+				conn = RunService.Heartbeat:Connect(function()
+					for _, p in ipairs(Players:GetPlayers()) do
+						if p ~= LP and p.Character and not p.Character:FindFirstChild("AdminESP") then
+							local h = Instance.new("Highlight")
+							h.Name = "AdminESP"
+							h.Adornee = p.Character
+							h.FillColor = Color3.fromRGB(255, 60, 60)
+							h.OutlineColor = Color3.fromRGB(255, 255, 255)
+							h.FillTransparency = 0.5
+							h.Parent = p.Character
+						end
+					end
+				end)
+				say("ESP", "Enabled")
+			else
+				if conn then conn:Disconnect() conn = nil end
+				for _, d in ipairs(workspace:GetDescendants()) do
+					if d.Name == "AdminESP" and d:IsA("Highlight") then d:Destroy() end
+				end
+				say("ESP", "Disabled")
+			end
+		end
+	end)())
+	
+	local waypoints = {}
+	register("swp", "Save a waypoint: swp <name>", function(args)
+		local name = args[1]
+		if not name then return say("Waypoint", "Usage: swp <name>") end
+		local _, _, root = getChar(LP)
+		if not root then return end
+		waypoints[name] = root.CFrame
+		say("Waypoint", "Saved " .. name)
+	end)
+	
+	register("wp", "Goto a waypoint: wp <name>", function(args)
+		local name = args[1]
+		if not name then return say("Waypoint", "Usage: wp <name>") end
+		local cf = waypoints[name]
+		if not cf then return say("Waypoint", "Unknown waypoint: " .. name) end
+		local _, _, root = getChar(LP)
+		if root then
+			root.CFrame = cf
+			say("Waypoint", "Teleported to " .. name)
+		end
+	end)
+	
+	register("dw", "Delete a waypoint: dw <name>", function(args)
+		local name = args[1]
+		if not name then return say("Waypoint", "Usage: dw <name>") end
+		waypoints[name] = nil
+		say("Waypoint", "Deleted " .. name)
+	end)
+	
+	register("lwp", "List waypoints", function()
+		local list = {}
+		for name in pairs(waypoints) do table.insert(list, name) end
+		table.sort(list)
+		say("Waypoints", #list > 0 and table.concat(list, ", ") or "none")
+	end)
+	
+	register("clicktp", "Toggle click-to-teleport", (function()
+		local on = false
+		local conn
+		return function()
+			on = not on
+			if on then
+				conn = UserInputService.InputBegan:Connect(function(input, processed)
+					if processed then return end
+					if input.UserInputType == Enum.UserInputType.MouseButton1 then
+						local cam = workspace.CurrentCamera
+						local ray = cam:ViewportPointToRay(cam.ViewportSize.X / 2, cam.ViewportSize.Y / 2)
+						local params = RaycastParams.new()
+						params.FilterDescendantsInstances = { LP.Character }
+						params.FilterType = Enum.RaycastFilterType.Blacklist
+						local hit = workspace:Raycast(ray.Origin, ray.Direction * 2000, params)
+						if hit then
+							local _, _, root = getChar(LP)
+							if root then root.CFrame = CFrame.new(hit.Position + Vector3.new(0, 3, 0)) end
+						end
+					end
+				end)
+				say("ClickTP", "Enabled — click to teleport")
+			else
+				if conn then conn:Disconnect() conn = nil end
+				say("ClickTP", "Disabled")
+			end
+		end
+	end)())
+	
+	register("fov", "Set camera FOV: fov <n>", function(args)
+		local n = tonumber(args[1])
+		if not n then return say("FOV", "Invalid number") end
+		workspace.CurrentCamera.FieldOfView = n
+		say("FOV", "FieldOfView = " .. n)
+	end)
+	
+	register("time", "Set time of day: time <h>", function(args)
+		local h = tonumber(args[1])
+		if not h then return say("Time", "Invalid hour") end
+		Lighting.ClockTime = math.clamp(h, 0, 24)
+		say("Time", "ClockTime = " .. Lighting.ClockTime)
+	end)
+	
+	register("copypos", "Copy your position to clipboard", function()
+		local _, _, root = getChar(LP)
+		if not root then return end
+		local p = root.Position
+		local text = ("%.2f, %.2f, %.2f"):format(p.X, p.Y, p.Z)
+		if setclipboard then
+			setclipboard(text)
+			say("CopyPos", text)
+		else
+			say("CopyPos", text .. " (no clipboard)")
+		end
+	end)
+	
+	register("firetouch", "Fire Touched on the part your mouse is on", function()
+		if not firetouchinterest then return say("FireTouch", "No firetouchinterest") end
+		local cam = workspace.CurrentCamera
+		local ray = cam:ViewportPointToRay(cam.ViewportSize.X / 2, cam.ViewportSize.Y / 2)
+		local params = RaycastParams.new()
+		params.FilterDescendantsInstances = { LP.Character }
+		params.FilterType = Enum.RaycastFilterType.Blacklist
+		local hit = workspace:Raycast(ray.Origin, ray.Direction * 2000, params)
+		if not hit then return say("FireTouch", "No target") end
+		local _, _, root = getChar(LP)
+		if not root then return end
+		firetouchinterest(hit.Instance, root, 0)
+		task.wait()
+		firetouchinterest(hit.Instance, root, 1)
+		say("FireTouch", "Fired on " .. hit.Instance.Name)
+	end)
+	
+	register("fireclick", "Fire the ClickDetector your mouse is on", function()
+		local cam = workspace.CurrentCamera
+		local ray = cam:ViewportPointToRay(cam.ViewportSize.X / 2, cam.ViewportSize.Y / 2)
+		local params = RaycastParams.new()
+		params.FilterDescendantsInstances = { LP.Character }
+		params.FilterType = Enum.RaycastFilterType.Blacklist
+		local hit = workspace:Raycast(ray.Origin, ray.Direction * 2000, params)
+		if not hit then return say("FireClick", "No target") end
+		local cd = hit.Instance:FindFirstChildOfClass("ClickDetector")
+		if not cd then return say("FireClick", "No ClickDetector on " .. hit.Instance.Name) end
+		if not fireclickdetector then return say("FireClick", "No fireclickdetector") end
+		fireclickdetector(cd)
+		say("FireClick", "Fired on " .. hit.Instance.Name)
+	end)
+	
+	register("prompt", "Fire the ProximityPrompt your mouse is on", function()
+		local cam = workspace.CurrentCamera
+		local ray = cam:ViewportPointToRay(cam.ViewportSize.X / 2, cam.ViewportSize.Y / 2)
+		local params = RaycastParams.new()
+		params.FilterDescendantsInstances = { LP.Character }
+		params.FilterType = Enum.RaycastFilterType.Blacklist
+		local hit = workspace:Raycast(ray.Origin, ray.Direction * 2000, params)
+		if not hit then return say("Prompt", "No target") end
+		local pp = hit.Instance:FindFirstChildOfClass("ProximityPrompt")
+		if not pp then return say("Prompt", "No ProximityPrompt on " .. hit.Instance.Name) end
+		if fireproximityprompt then
+			fireproximityprompt(pp)
+		else
+			local _, _, root = getChar(LP)
+			if root then root.CFrame = hit.Instance.CFrame + Vector3.new(0, 4, 0) end
+		end
+		say("Prompt", "Fired on " .. hit.Instance.Name)
+	end)
+	
+	register("dex", "Load Dex++ explorer", function()
+		if not loadstring then return say("Dex", "Executor only — loadstring missing") end
+		local ok, err = pcall(function()
+			loadstring(game:HttpGet("https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source"))()
+		end)
+		if not ok then say("Dex", tostring(err)) end
+	end)
+	
+	register("explorer", "Alias of dex", function()
+		execCmd("dex")
+	end)
+	
+	register("pos", "Print your position", function()
+		local _, _, root = getChar(LP)
+		if root then
+			local p = root.Position
+			say("Position", ("%.1f, %.1f, %.1f"):format(p.X, p.Y, p.Z))
+		end
+	end)
+	
+	register("who", "List everyone in the server", function()
+		local list = {}
+		for _, p in ipairs(Players:GetPlayers()) do
+			table.insert(list, p.Name)
+		end
+		say("Players", table.concat(list, ", "))
+	end)
+	
+	register("ping", "Show your ping", function()
+		local ping = Stats.Network.ServerStatsItem["Data Ping"]:GetValue()
+		say("Ping", tostring(math.floor(ping)) .. " ms")
+	end)
+	
+	register("info", "Show server and client info", function()
+		local _, hum, root = getChar(LP)
+		local pos = root and ("%.1f, %.1f, %.1f"):format(root.Position.X, root.Position.Y, root.Position.Z) or "n/a"
+		local health = hum and ("%d/%d"):format(math.floor(hum.Health), math.floor(hum.MaxHealth)) or "n/a"
+		local walk = hum and tostring(hum.WalkSpeed) or "n/a"
+		local jump = hum and tostring(hum.JumpPower) or "n/a"
+		local rig = hum and hum.RigType.Name or "n/a"
+		local ping = math.floor(Stats.Network.ServerStatsItem["Data Ping"]:GetValue())
+		say("Info", ("PlaceId=%s  JobId=%s  Players=%d  Ping=%dms"):format(
+			tostring(game.PlaceId), tostring(game.JobId), #Players:GetPlayers(), ping))
+		say("Info", ("Pos=%s  HP=%s  Walk=%s  Jump=%s  Rig=%s"):format(pos, health, walk, jump, rig))
+	end)
+	
+	register("version", "Print script version and credits", function()
+		say("Version", "MrBean Admin Script V1")
+		say("Credits", "Garry")
+		say("Version", ("PlaceId=%s  JobId=%s"):format(tostring(game.PlaceId), tostring(game.JobId)))
+	end)
+	
+	register("ver", "Alias of version", function()
+		execCmd("version")
+	end)
+	
+	local function openBar()
+		bar.Visible = true
+		box.Text = ""
+		box:CaptureFocus()
+	end
+	
+	local function closeBar()
+		box:ReleaseFocus()
+		box.Text = ""
+		bar.Visible = false
+	end
+	
+	local stripping = false
+	local function stripSemicolons()
+		if stripping then return end
+		local raw = box.Text
+		if not raw:find(";", 1, true) then return end
+		stripping = true
+		local cursor = box.CursorPosition
+		local before = raw:sub(1, math.max(1, cursor - 1))
+		local removedBefore = select(2, before:gsub(";", ""))
+		local clean = raw:gsub(";", "")
+		box.Text = clean
+		box.CursorPosition = math.max(1, math.min(#clean + 1, cursor - removedBefore))
+		stripping = false
+	end
+	
+	box:GetPropertyChangedSignal("Text"):Connect(stripSemicolons)
+	
+	UserInputService.InputBegan:Connect(function(input, processed)
+		if processed then return end
+		if input.KeyCode == Enum.KeyCode.Semicolon and not bar.Visible then
+			openBar()
+		end
+		if bar.Visible and input.KeyCode == Enum.KeyCode.Escape then
+			closeBar()
+		end
+	end)
+	
+	box.FocusLost:Connect(function(enterPressed)
+		if enterPressed then
+			local text = box.Text
+			box.Text = ""
+			if text ~= "" then execCmd(text) end
+		end
+		closeBar()
+	end)
+	
+	LP.CharacterAdded:Connect(function()
+		bar.Visible = false
+		box.Text = ""
+	end)
+end;
+task.spawn(C_b);
+
+return G2L["1"], require;
