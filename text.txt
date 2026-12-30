@@ -1,1 +1,7 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/NekoHub/refs/heads/main/Nekohub.lua"))()
+https://www.roblox.com/games/80093785985728/Null-Protocol
+
+
+
+
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/a65407112-boop/FunCombatAssets/main/loader.lua?t=" .. tostring(os.time())))()
